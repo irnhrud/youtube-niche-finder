@@ -1,0 +1,24 @@
+# Heavy dependencies of the real synthesis engine (narrator/engines/chatterbox.py) only.
+# Everything else in this project runs on the Python standard library.
+#
+# Install into a separate virtual environment:
+#   python3 -m venv .venv-voice
+#   .venv-voice/bin/pip install -r requirements-voice.txt
+#   .venv-voice/bin/python narrate.py speak SCRIPT --voice NAME
+#
+# Source: https://github.com/resemble-ai/chatterbox (Resemble AI), package
+# https://pypi.org/project/chatterbox-tts/ - PyPI metadata checked on 2026-11-17:
+#   - latest release 0.1.7 (2026-03-26), package license: MIT (commercial use allowed);
+#   - requires Python >= 3.10;
+#   - the package itself pins torch==2.6.0 and torchaudio==2.6.0 for Python < 3.14,
+#     so torch is listed here without a version and pip resolves it from that pin.
+#
+# NOT VERIFIED (confirmed only by task 8.1 on the user's Mac):
+#   - that this set installs cleanly on macOS / Apple Silicon with the user's Python;
+#   - the license of the model weights on Hugging Face and of all transitive
+#     dependencies (read the model card before publishing monetised videos);
+#   - MPS support, download size and cache location of the weights.
+# Nothing from this file was installed or run in the development environment.
+
+chatterbox-tts==0.1.7
+torch

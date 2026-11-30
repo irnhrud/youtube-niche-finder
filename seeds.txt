@@ -1,0 +1,12 @@
+# One seed topic per line. Each seed costs ~240 quota units (10,000 free per day).
+# Use 2-4 word topics the way a viewer would search them.
+home espresso
+budget travel japan
+personal finance for beginners
+ai tools for productivity
+history documentaries
+home workout no equipment
+woodworking for beginners
+true crime stories
+space documentaries
+minimalist living
